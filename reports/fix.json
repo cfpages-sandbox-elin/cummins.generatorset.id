@@ -1,0 +1,7523 @@
+{
+  "site": "https://cummins.generatorset.id",
+  "generated": "2026-12-10",
+  "items": [
+    {
+      "url": "/about/",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/10/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/11/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/12/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/13/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/14/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/15/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/16/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/17/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/18/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/19/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/2/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/20/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/21/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/22/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/23/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/24/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/25/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/26/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/27/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/28/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/29/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/3/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/30/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/31/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/32/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/33/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/34/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/35/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/36/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/37/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/38/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/39/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/4/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/40/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/41/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/42/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/43/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/44/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/45/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/46/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/47/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/48/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/49/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/5/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/6/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/7/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/8/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/page/9/",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/contact/",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-aceh-barat-daya",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-aceh-barat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-aceh-besar",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-aceh-jaya",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-aceh-selatan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-aceh-singkil",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-aceh-tamiang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-aceh-tengah",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-aceh-tenggara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-aceh-timur",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-aceh-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-agam",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-alor",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-ambon",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-asahan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-asmat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-badung",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-balangan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-balikpapan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-banda-aceh",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-bandar-lampung",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-bandung-barat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-bandung",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-banggai-kepulauan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-banggai-laut",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-banggai",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-bangka-barat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-bangka-selatan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-bangka-tengah",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-bangka",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-bangkalan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-bangli",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-banjar",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-banjarbaru",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-banjarmasin",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-banjarnegara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-bantaeng",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-bantul",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-banyuasin",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-banyumas",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-banyuwangi",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-barito-kuala",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-barito-selatan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-barito-timur",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-barito-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-barru",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-batam",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-batang-hari",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-batang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-batu-bara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-batu",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-bau-bau",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-bekasi",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-belitung-timur",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-belitung",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-belu",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-bener-meriah",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-bengkalis",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-bengkayang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-bengkulu-selatan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-bengkulu-tengah",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-bengkulu-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-bengkulu",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-berau",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-biak-numfor",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-bima",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-binjai",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-bintan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-bireuen",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-bitung",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-blitar",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-blora",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-boalemo",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-bogor",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-bojonegoro",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-bolaang-mongondow-selatan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-bolaang-mongondow-timur",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-bolaang-mongondow-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-bolaang-mongondow",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-bombana",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-bondowoso",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-bone-bolango",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-bone",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-bontang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-boven-digoel",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-boyolali",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-brebes",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-bukittinggi",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-buleleng",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-bulukumba",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-bulungan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-bungo",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-buol",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-buru-selatan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-buru",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-buton-selatan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-buton-tengah",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-buton-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-buton",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-ciamis",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-cianjur",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-cilacap",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-cilegon",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-cimahi",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-cirebon",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-dairi",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-deiyai",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-deli-serdang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-demak",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-denpasar",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-depok",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-dharmasraya",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-dogiyai",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-dompu",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-donggala",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-dumai",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-empat-lawang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-ende",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-enrekang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-fakfak",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-flores-timur",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-garut",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-gayo-lues",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-gianyar",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-gorontalo-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-gorontalo",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-gowa",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-gresik",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-grobogan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-gunung-kidul",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-gunung-mas",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-gunungsitoli",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-halmahera-barat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-halmahera-selatan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-halmahera-tengah",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-halmahera-timur",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-halmahera-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-hulu-sungai-selatan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-hulu-sungai-tengah",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-hulu-sungai-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-humbang-hasundutan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-indragiri-hilir",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-indragiri-hulu",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-indramayu",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-intan-jaya",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-jakarta-barat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-jakarta-pusat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-jakarta-selatan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-jakarta-timur",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-jakarta-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-jambi",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-jayapura",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-jayawijaya",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-jember",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-jembrana",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-jeneponto",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-jepara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-jogja",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-jombang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-kaimana",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-kampar",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-kapuas-hulu",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-kapuas",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-karanganyar",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-karangasem",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-karawang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-karimun",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-karo",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-katingan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-kaur",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-kayong-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-kebumen",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-kediri",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-keerom",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-kendal",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-kendari",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-kepahiang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-kepulauan-anambas",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-kepulauan-aru",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-kepulauan-mentawai",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-kepulauan-meranti",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-kepulauan-sangihe",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-kepulauan-selayar",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-kepulauan-seribu",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-kepulauan-siau-tagulandang-biaro-sitaro",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-kepulauan-sula",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-kepulauan-talaud",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-kepulauan-tanimbar-maluku-tenggara-barat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-kepulauan-yapen",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-kerinci",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-ketapang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-klaten",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-klungkung",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-kolaka-timur",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-kolaka-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-kolaka",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-konawe-kepulauan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-konawe-selatan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-konawe-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-konawe",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-kotabaru",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-kotamobagu",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-kotawaringin-barat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-kotawaringin-timur",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-kuantan-singingi",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-kubu-raya",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-kudus",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-kulon-progo",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-kuningan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-kupang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-kutai-barat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-kutai-kartanegara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-kutai-timur",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-labuhanbatu-selatan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-labuhanbatu-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-labuhanbatu",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-lahat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-lamandau",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-lamongan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-lampung-barat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-lampung-selatan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-lampung-tengah",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-lampung-timur",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-lampung-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-landak",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-langkat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-langsa",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-lanny-jaya",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-lebak",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-lebong",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-lembata",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-lhokseumawe",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-lima-puluh-kota",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-lingga",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-lombok-barat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-lombok-tengah",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-lombok-timur",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-lombok-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-lubuk-linggau",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-lumajang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-luwu-timur",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-luwu-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-luwu",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-madiun",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-magelang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-magetan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-mahakam-ulu",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-majalengka",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-majene",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-makassar",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-malaka",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-malang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-malinau",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-maluku-barat-daya",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-maluku-tengah",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-maluku-tenggara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-mamasa",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-mamberamo-raya",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-mamberamo-tengah",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-mamuju-tengah",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-mamuju",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-manado",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-mandailing-natal",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-manggarai-barat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-manggarai-timur",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-manggarai",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-manokwari-selatan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-manokwari",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-mappi",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-maros",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-mataram",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-maybrat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-medan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-melawi",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-mempawah",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-merangin",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-merauke",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-mesuji",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-metro",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-mimika",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-minahasa-selatan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-minahasa-tenggara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-minahasa-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-minahasa",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-mojokerto",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-morowali-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-morowali",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-muara-enim",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-muaro-jambi",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-muko-muko",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-muna-barat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-muna",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-murung-raya",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-musi-banyuasin",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-musi-rawas-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-musi-rawas",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-nabire",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-nagan-raya",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-nagekeo",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-natuna",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-nduga",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-ngada",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-nganjuk",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-ngawi",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-nias-barat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-nias-selatan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-nias-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-nias",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-nunukan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-ogan-ilir",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-ogan-komering-ilir",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-ogan-komering-ulu-selatan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-ogan-komering-ulu-timur",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-ogan-komering-ulu",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-pacitan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-padang-lawas-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-padang-lawas",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-padang-panjang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-padang-pariaman",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-padang-sidempuan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-padang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-pagar-alam",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-pakpak-bharat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-palangka-raya",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-palembang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-palopo",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-palu",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-pamekasan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-pandeglang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-pangandaran",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-pangkajene-kepulauan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-pangkal-pinang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-paniai",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-parepare",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-pariaman",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-parigi-moutong",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-pasaman-barat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-pasaman",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-pasangkayu-mamuju-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-paser",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-pasuruan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-pati",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-payakumbuh",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-pegunungan-arfak",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-pegunungan-bintang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-pekalongan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-pekanbaru",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-pelalawan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-pemalang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-pematang-siantar",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-penajam-paser-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-penukal-abab-lematang-ilir",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-pesawaran",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-pesisir-barat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-pesisir-selatan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-pidie-jaya",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-pidie",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-pinrang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-pohuwato",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-polewali-mandar",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-ponorogo",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-pontianak",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-poso",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-prabumulih",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-pringsewu",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-probolinggo",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-pulang-pisau",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-pulau-morotai",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-pulau-taliabu",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-puncak-jaya",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-puncak",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-purbalingga",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-purwakarta",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-purworejo",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-raja-ampat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-rejang-lebong",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-rembang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-rokan-hilir",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-rokan-hulu",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-rote-ndao",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-sabang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-sabu-raijua",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-salatiga",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-samarinda",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-sambas",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-samosir",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-sampang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-sanggau",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-sarmi",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-sarolangun",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-sawah-lunto",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-sekadau",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-seluma",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-semarang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-seram-bagian-barat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-seram-bagian-timur",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-serang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-serdang-bedagai",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-seruyan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-siak",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-sibolga",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-sidenreng-rappang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-sidoarjo",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-sigi",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-sijunjung",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-sikka",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-simalungun",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-simeulue",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-singkawang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-sinjai",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-sintang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-situbondo",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-sleman",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-solok-selatan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-solok",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-soppeng",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-sorong-selatan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-sorong",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-sragen",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-subang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-subulussalam",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-sukabumi",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-sukamara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-sukoharjo",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-sumba-barat-daya",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-sumba-barat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-sumba-tengah",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-sumba-timur",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-sumbawa-barat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-sumbawa",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-sumedang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-sumenep",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-sungaipenuh",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-supiori",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-surabaya",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-surakarta",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-tabalong",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-tabanan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-takalar",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-tambrauw",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-tana-tidung",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-tana-toraja",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-tanah-bumbu",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-tanah-datar",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-tanah-laut",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-tangerang-selatan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-tangerang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-tanggamus",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-tanjung-balai",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-tanjung-jabung-barat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-tanjung-jabung-timur",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-tanjung-pinang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-tapanuli-selatan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-tapanuli-tengah",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-tapanuli-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-tapin",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-tarakan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-tasikmalaya",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-tebing-tinggi",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-tebo",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-tegal",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-teluk-bintuni",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-teluk-wondama",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-temanggung",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-ternate",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-tidore-kepulauan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-timor-tengah-selatan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-timor-tengah-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-toba-samosir",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-tojo-una-una",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-toli-toli",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-tolikara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-tomohon",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-toraja-utara",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-trenggalek",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-tual",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-tuban",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-tulang-bawang-barat",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-tulang-bawang",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-tulungagung",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-wajo",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-wakatobi",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-waropen",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-way-kanan",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-wonogiri",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-wonosobo",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-yahukimo",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genset-cummins-yalimo",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/",
+      "score": 73,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/services/",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    }
+  ]
+}
